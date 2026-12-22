@@ -1,0 +1,20 @@
+# Dados reais e relatórios gerados
+dados/
+saida/
+*.csv
+*.xlsx
+*.pdf
+
+# Ambiente virtual
+.venv/
+
+# Arquivos de trava (LibreOffice e Excel)
+.~lock.*
+~$*
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Exceção: exemplo com dados fictícios
+!exemplos/produtos_exemplo.csv

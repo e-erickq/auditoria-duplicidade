@@ -1,0 +1,17 @@
+{
+  "regra_padrao": "MESMA_CATEGORIA",
+  "equivalencias": {
+    "AMORTECEDOR": "AMORTECEDORES",
+    "AMORTECEDOR VW": "AMORTECEDORES",
+    "FILTROS": "FILTRO",
+    "DIRECAO MEC": "DIRECAO"
+  },
+  "compativeis": {
+    "AMORTECEDORES": ["SUSPENSAO"],
+    "SUSPENSAO": ["AMORTECEDORES", "DIRECAO"],
+    "DIRECAO": ["SUSPENSAO"],
+    "FILTRO": ["FILTRO DE OLEO", "FILTRO DE AR"],
+    "FILTRO DE OLEO": ["FILTRO"],
+    "FILTRO DE AR": ["FILTRO"]
+  }
+}
